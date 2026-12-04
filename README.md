@@ -1,9 +1,6 @@
 # TomeaBlox
 
-## Setup
-
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+A Tomea2012-themed Minecraft mod for Fabric.
 
 ## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+This project is licensed under the [Tomea Modding License (TML) v1.0](https://github.com). See [LICENSE.md](./LICENSE.md) for details.

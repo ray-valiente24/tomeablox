@@ -1,9 +1,9 @@
-#
-# https://help.github.com/articles/dealing-with-line-endings/
-#
-# Linux start script should use lf
-/gradlew        text eol=lf
+# Set default behavior to normalize text files to LF across Windows and Ubuntu
+* text=auto eol=lf
 
-# These are Windows script files and should use crlf
-*.bat           text eol=crlf
+# Keep Windows batch scripts as CRLF
+*.bat text eol=crlf
 
+# Mark binary files so Git never alters their bytes
+*.jar binary
+*.png binary

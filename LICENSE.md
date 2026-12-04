@@ -1,0 +1,29 @@
+# Tomea Modding License (TML) v1.0
+
+Copyright (c) 2026 Pizeltray Studios. All Rights Reserved.
+
+This license governs the use, compilation, and sharing of the source code, assets, and compiled files ("the Software") belonging to **Pizeltray Studios** ("the Owner"). By downloading, viewing, compiling, or using the Software, you agree to the following terms:
+
+---
+
+### 1. Ownership
+All source code, assets, textures, models, and compiled files remain the exclusive intellectual property of **Pizeltray Studios**. You do not gain ownership of any part of the Software under this license.
+
+### 2. What You ARE Allowed to Do
+* **Compile & Play:** You may download the source code, compile it yourself, and use the compiled version (`.jar`) for personal gameplay or private servers.
+* **Learn & Take Snippets:** You may study the code for inspiration and copy small snippets or structural templates into your own projects, provided you do not copy the mod as a whole or present the Owner's work as your own.
+* **Share & Talk About It:** You may share screenshots, videos, reviews, and discussions about the Software with others, as long as you do not redistribute the files themselves.
+
+### 3. What You Are NOT Allowed to Do
+* **No Reuploading or Redistribution:** You may **not** reupload, mirror, or redistribute the source code or compiled `.jar` files on GitHub, Modrinth, CurseForge, Planet Minecraft, file-sharing sites, or any other code-hosting or mod-hosting platform—whether modified or unmodified.
+* **No False Attribution:** You may **not** claim that you made the Software, nor tell or imply to others that **Pizeltray Studios** did not create it.
+
+### 4. Social Media & Content Creation Requirement
+* If you post videos, streams, screenshots, or other content on social media (such as YouTube, TikTok, X, Instagram, or Discord) that features or shows the Software—**even if it only appears in the background**—you **must** clearly include the **tomeablox** in the post's description, caption, or credits.
+
+### 5. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL **Pizeltray Studios** BE LIABLE FOR ANY CLAIM, DAMAGES, WORLD CORRUPTION, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+---
+
+[![License: TML v1.0](https://shields.io)](https://github.com/ray-valiente24/tomea-modding-license/)
