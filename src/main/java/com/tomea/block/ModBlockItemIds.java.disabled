@@ -1,0 +1,13 @@
+package com.tomea.block;
+
+import net.minecraft.references.BlockItemId;
+import net.minecraft.resources.Identifier;
+
+public class ModBlockItemIdsUnused {
+    public static final BlockItemId TOMEA_HEAD_BLOCK = create("tomea_head_block");
+
+    private static BlockItemId create(String name) {
+        Identifier id = Identifier.fromNamespaceAndPath("tomeablox", name);
+        return BlockItemId.create(id, id);
+    }
+}
