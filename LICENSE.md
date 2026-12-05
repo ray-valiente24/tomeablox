@@ -1,4 +1,4 @@
-# Tomea Modding License (TML) v1.0
+# Tomea Modding License (TML) v1.1
 
 Copyright (c) [Year] [Owner / Company Name]. All Rights Reserved.
 
