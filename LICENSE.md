@@ -27,4 +27,4 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ---
 
-[![License: TML v1.0](https://shields.io)](https://github.com/ray-valiente24/tomea-modding-license/)
+[![License: TML v1.1](https://shields.io)](https://github.com/ray-valiente24/tomea-modding-license/)
