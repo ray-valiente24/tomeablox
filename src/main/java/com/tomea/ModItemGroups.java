@@ -1,0 +1,32 @@
+package com.tomea;
+
+import com.tomea.block.ModBlocks;
+import com.tomea.block.TomeaHeadBlock;
+import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.PotionContents;
+
+public class ModItemGroups {
+    public static final CreativeModeTab TOMEAS_WINE_TAB = Registry.register(
+            BuiltInRegistries.CREATIVE_MODE_TAB,
+            TomeaBlox.id("tomeablox_tab"),
+            FabricCreativeModeTab.builder()
+                    .title(Component.translatable("itemGroup.tomeablox.tomeablox_tab"))
+                    .icon(() -> new ItemStack(TomeaHeadBlock.TOMEA_HEAD_BLOCK))
+                    .displayItems((context, entries) -> {
+
+                        entries.accept(TomeaHeadBlock.TOMEA_HEAD_BLOCK);
+                    })
+
+                    .build()
+    );
+
+    public static void initialize() {
+        TomeaBlox.LOGGER.info("Registering Creative Tabs for " + TomeaBlox.MOD_ID);
+    }
+}
