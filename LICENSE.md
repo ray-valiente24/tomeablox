@@ -1,14 +1,14 @@
 # Tomea Modding License (TML) v1.2
 
-Copyright (c) [Year] [Owner / Company Name]. All Rights Reserved.
+Copyright (c) 2026 Pizeltray Studios. All Rights Reserved.
 
-This license governs the use, compilation, and sharing of the source code, assets, and compiled files ("the Software") belonging to **[Owner / Company Name]** ("the Owner"). By downloading, viewing, compiling, or using the Software, you agree to the following terms:
+This license governs the use, compilation, and sharing of the source code, assets, and compiled files ("the Software") belonging to **Pizeltray Studios** ("the Owner"). By downloading, viewing, compiling, or using the Software, you agree to the following terms:
 
 ---
 
 ### 1. Ownership
 
-All source code, assets, textures, models, and compiled files remain the exclusive intellectual property of **[Owner / Company Name]**. You do not gain ownership of any part of the Software under this license.
+All source code, assets, textures, models, and compiled files remain the exclusive intellectual property of **Pizeltray Studios**. You do not gain ownership of any part of the Software under this license.
 
 ### 2. What You ARE Allowed to Do
 
@@ -21,7 +21,7 @@ All source code, assets, textures, models, and compiled files remain the exclusi
 ### 3. What You Are NOT Allowed to Do
 
 - **No Reuploading or Redistribution:** You may **not** reupload, mirror, or redistribute the source code or compiled `.jar` files on GitHub, Modrinth, CurseForge, Planet Minecraft, file-sharing sites, or any other code-hosting or mod-hosting platform unmodified as a standalone mod.
-- **No False Attribution:** You may **not** claim that you made the Software, nor tell or imply to others that **[Owner / Company Name]** did not create it.
+- **No False Attribution:** You may **not** claim that you made the Software, nor tell or imply to others that **Pizeltray Studios** did not create it.
 
 ### 4. Social Media & Content Creation Requirement
 
@@ -29,7 +29,7 @@ All source code, assets, textures, models, and compiled files remain the exclusi
 
 ### 5. Disclaimer of Warranty
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL **[Owner / Company Name]** BE LIABLE FOR ANY CLAIM, DAMAGES, WORLD CORRUPTION, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL **PIZELTRAY STUDIOS** BE LIABLE FOR ANY CLAIM, DAMAGES, WORLD CORRUPTION, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
 
 ---
 
