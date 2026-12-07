@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "tomeablox:block/tomea_head_block" },
+    "facing=east": { "model": "tomeablox:block/tomea_head_block", "y": 90 },
+    "facing=south": { "model": "tomeablox:block/tomea_head_block", "y": 180 },
+    "facing=west": { "model": "tomeablox:block/tomea_head_block", "y": 270 }
+  }
+}

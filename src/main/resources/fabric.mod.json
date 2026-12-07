@@ -8,10 +8,10 @@
 		"Me!"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://tinyurl.com/tomea-s-skyblock",
+		"sources": "https://github.com/ray-valiente24/tomeablox"
 	},
-	"license": "Tomea Modding License v1.0",
+	"license": "Tomea Modding License v1.2.1",
 	"icon": "assets/tomeablox/icon.png",
 	"environment": "*",
 	"entrypoints": {

@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "tomeablox:block/head_front",
+    "front": "tomeablox:block/head_front",
+    "left": "tomeablox:block/head_left_side",
+    "right": "tomeablox:block/head_right_side",
+    "top": "tomeablox:block/head_leftdark",
+    "bottom": "tomeablox:block/head_leftlight",
+    "back": "tomeablox:block/head_leftlight"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": { "texture": "#front", "cullface": "north" },
+        "east": { "texture": "#left", "cullface": "east" },
+        "west": { "texture": "#right", "cullface": "west" },
+        "up": { "texture": "#top", "cullface": "up" },
+        "down": { "texture": "#bottom", "rotation": 180, "cullface": "down" },
+        "south": { "texture": "#back", "rotation": 180, "cullface": "south" }
+      }
+    }
+  ]
+}
