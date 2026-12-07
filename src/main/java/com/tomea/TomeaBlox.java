@@ -1,6 +1,7 @@
 package com.tomea;
 
 import com.tomea.block.TomeaHeadBlock;
+import com.tomea.item.TomeaItems;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -20,6 +21,7 @@ public class TomeaBlox implements ModInitializer {
 		// Proceed with mild caution.
 
 		TomeaHeadBlock.initialize();
+		TomeaItems.initialize();
 		ModItemGroups.initialize();
 
 		LOGGER.info("Hello TomeaBlox");

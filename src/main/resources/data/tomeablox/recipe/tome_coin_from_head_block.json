@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tomeablox:tomea_head_block"
+  ],
+  "result": {
+    "id": "tomeablox:tomea_coin",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": false,
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "tomeablox:tomea_coin"
+  },
+  "result": {
+    "id": "tomeablox:tomea_head_block",
+    "count": 1
+  }
+}

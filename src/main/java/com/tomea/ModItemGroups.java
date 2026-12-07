@@ -2,6 +2,7 @@ package com.tomea;
 
 import com.tomea.block.ModBlocks;
 import com.tomea.block.TomeaHeadBlock;
+import com.tomea.item.TomeaItems;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -21,6 +22,7 @@ public class ModItemGroups {
                     .displayItems((context, entries) -> {
 
                         entries.accept(TomeaHeadBlock.TOMEA_HEAD_BLOCK);
+                        entries.accept(TomeaItems.TOMEA_COIN);
                     })
 
                     .build()

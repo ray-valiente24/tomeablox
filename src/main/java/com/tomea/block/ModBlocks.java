@@ -21,6 +21,7 @@ public class ModBlocks {
             BlockBehaviour.Properties.of()
                     .strength(2.5f)
                     .sound(SoundType.STONE)
+                    .strength(2.0f)
     );
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> factory, BlockBehaviour.Properties properties) {

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.3,
+  "ingredient": "minecraft:gold_nugget",
+  "result": {
+    "id": "tomeablox:tomea_coin"
+  },
+  "show_notification": false
+}

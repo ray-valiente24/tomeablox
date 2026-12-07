@@ -1,4 +1,6 @@
 {
   "block.tomeablox.tomea_head_block": "Tomea Head Block",
-  "itemGroup.tomeablox.tomeablox_tab": "TomeaBlox"
+  "itemGroup.tomeablox.tomeablox_tab": "TomeaBlox",
+  "item.tomeablox.tomea_coin": "Tomea Coin",
+  "itemTooltip.tomeablox.tomea_coin": "For crafting the Tomea Head Block"
 }
