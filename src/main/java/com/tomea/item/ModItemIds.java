@@ -10,6 +10,8 @@ public class ModItemIds {
 
     public static final ResourceKey<Item> TOMEA_COIN = create("tomea_coin");
 
+    public static final ResourceKey<Item> TOMEA_APPLE = create("tomea_apple");
+
     public static ResourceKey<Item> create(String name) {
         // Create the item key.
         return ResourceKey.create(Registries.ITEM, TomeaBlox.id(name));
