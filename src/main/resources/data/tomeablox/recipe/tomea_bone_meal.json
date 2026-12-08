@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": false,
+  "category": "misc",
+  "pattern": ["AB", "BA"],
+  "key": {
+    "A": ["minecraft:bone_meal"],
+    "B": ["tomeablox:tomea_apple"]
+  },
+  "result": {
+    "id": "tomeablox:tomea_bone_meal",
+    "count": 1
+  }
+}

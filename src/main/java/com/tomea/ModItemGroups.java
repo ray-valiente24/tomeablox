@@ -24,6 +24,7 @@ public class ModItemGroups {
                         entries.accept(TomeaHeadBlock.TOMEA_HEAD_BLOCK);
                         entries.accept(TomeaItems.TOMEA_COIN);
                         entries.accept(TomeaItems.TOMEA_APPLE);
+                        entries.accept(TomeaItems.TOMEA_BONE_MEAL);
                     })
 
                     .build()
