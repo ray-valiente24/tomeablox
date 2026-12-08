@@ -4,5 +4,10 @@
   "item.tomeablox.tomea_coin": "Tomea Coin",
   "itemTooltip.tomeablox.tomea_coin": "For crafting the Tomea Head Block",
   "item.tomeablox.tomea_apple": "Tomea Apple",
-  "item.tomeablox.tomea_bone_meal": "Tomea Bone Meal"
+  "item.tomeablox.tomea_bone_meal": "Tomea Bone Meal",
+  "effect.tomeablox.richness": "Richness",
+  "item.minecraft.potion.effect.richness": "Potion of Richness",
+  "item.minecraft.splash_potion.effect.richness": "Splash Potion of Richness",
+  "item.minecraft.lingering_potion.effect.richness": "Lingering Potion of Richness",
+  "item.minecraft.tipped_arrow.effect.richness": "Arrow of Richness"
 }

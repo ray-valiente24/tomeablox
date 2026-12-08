@@ -1,12 +1,24 @@
 package com.tomea.item;
 
+import com.tomea.TomeaBlox;
+import com.tomea.effects.TomeaEffects;
+import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.Potion;
+import net.minecraft.world.item.alchemy.Potions;
 import net.minecraft.world.item.component.Compostable;
+import net.minecraft.world.item.component.Consumable;
+import net.minecraft.world.item.component.Consumables;
+import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.storage.loot.providers.number.ints.BinomialDistributionGenerator;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ResolvableInt;
@@ -31,12 +43,16 @@ public class TomeaItems {
             .saturationModifier(0.3f)
             .alwaysEdible() // Makes it edible even in full hunger bar.
             .build();
-
+    public static final Consumable TOMEA_APPLE_CONSUMABLE = Consumables.defaultFood()
+            .onConsume(new ApplyStatusEffectsConsumeEffect(
+                    new MobEffectInstance(TomeaEffects.RICHNESS, 20 * 20, 0), 1.0f))
+            .build();
     public static final Item TOMEA_APPLE = register(
             ModItemIds.TOMEA_APPLE,
             Item::new,
             new Item.Properties()
                     .food(TOMEA_APPLE_FOOD)
+                    .component(DataComponents.CONSUMABLE, TOMEA_APPLE_CONSUMABLE)
                     .compostable(ContextIntProviders.COMPOSTABLE_MEDIUM) // Change .COMPOSTABLE to how much range you want it in composter.
     );
 
@@ -55,6 +71,27 @@ public class TomeaItems {
                     .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)
     );
 
+    // TODO: Make texture for both.
+
+    // Custom Potion with Custom Effect
+    // Richness I (12.5 seconds)
+    public static final Holder<Potion> RICHNESS_POTION = Registry.registerForHolder(
+            BuiltInRegistries.POTION,
+            TomeaBlox.id("richness"),
+            new Potion("richness",
+                    new MobEffectInstance(TomeaEffects.RICHNESS, 250, 0)
+            )
+    );
+    // Richness II (6 seconds & amplifier = 1)
+    public static final Holder<Potion> STRONG_RICHNESS_POTION = Registry.registerForHolder(
+            BuiltInRegistries.POTION,
+            TomeaBlox.id("strong_richness"),
+            new Potion("richness",
+                    new MobEffectInstance(TomeaEffects.RICHNESS, 120, 1)
+            )
+    );
+
     public static void initialize() {
+        // If you are looking for ingredients of the potions look into ./src/main/resources/data/tomeablox/recipe
     }
 }

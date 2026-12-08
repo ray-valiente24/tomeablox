@@ -25,6 +25,8 @@ public class ModItemGroups {
                         entries.accept(TomeaItems.TOMEA_COIN);
                         entries.accept(TomeaItems.TOMEA_APPLE);
                         entries.accept(TomeaItems.TOMEA_BONE_MEAL);
+                        entries.accept(PotionContents.createItemStack(Items.POTION, TomeaItems.RICHNESS_POTION));
+                        entries.accept(PotionContents.createItemStack(Items.POTION, TomeaItems.STRONG_RICHNESS_POTION));
                     })
 
                     .build()
