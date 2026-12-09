@@ -1,0 +1,37 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:potion_contents",
+    "cases": [
+      {
+        "when": {
+          "potion": "tomeablox:richness"
+        },
+        "model": {
+          "type": "minecraft:model",
+          "model": "tomeablox:item/richness_potion"
+        }
+      },
+      {
+        "when": {
+          "potion": "tomeablox:strong_richness"
+        },
+        "model": {
+          "type": "minecraft:model",
+          "model": "tomeablox:item/richness_potion"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/potion",
+      "tints": [
+        {
+          "type": "minecraft:potion",
+          "default": -13083194
+        }
+      ]
+    }
+  }
+}
