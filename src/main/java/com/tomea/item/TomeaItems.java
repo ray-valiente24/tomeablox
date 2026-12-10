@@ -45,7 +45,7 @@ public class TomeaItems {
     // Custom Weapon
     public static final ToolMaterial FIRO_SWORD_MATERIAL = new ToolMaterial(
             BlockTags.INCORRECT_FOR_DIAMOND_TOOL, // or your own TagKey<Block>
-            455, // durability
+            512, // durability
             5.0F, // speed
             496.0F, // attack damage bonus (1.0 base + 496.0 + 3.0 sword = 500.0 total damage)
             22, // enchantment value
