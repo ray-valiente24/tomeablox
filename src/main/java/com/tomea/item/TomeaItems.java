@@ -6,12 +6,17 @@ import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.ToolMaterial;
 import net.minecraft.world.item.alchemy.Potion;
 import net.minecraft.world.item.alchemy.Potions;
 import net.minecraft.world.item.component.Compostable;
@@ -36,6 +41,24 @@ public class TomeaItems {
 
         return item;
     }
+
+    // Custom Weapon
+    public static final ToolMaterial FIRO_SWORD_MATERIAL = new ToolMaterial(
+            BlockTags.INCORRECT_FOR_DIAMOND_TOOL, // or your own TagKey<Block>
+            455, // durability
+            5.0F, // speed
+            496.0F, // attack damage bonus (1.0 base + 496.0 + 3.0 sword = 500.0 total damage)
+            22, // enchantment value
+            ItemTags.DIAMOND_TOOL_MATERIALS // or your own TagKey<Item> for anvil repairs
+    );
+    public static final Item FIRO_SWORD = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_SWORD, // <-- changed here
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_SWORD) // <-- and changed here
+                    .sword(FIRO_SWORD_MATERIAL, 3.0F, -2.4F)
+            )
+    );
 
     // Custom Food (Compostable)
     public static final FoodProperties TOMEA_APPLE_FOOD = new FoodProperties.Builder()
@@ -70,8 +93,6 @@ public class TomeaItems {
             new Item.Properties()
                     .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)
     );
-
-    // TODO: Make texture for both.
 
     // Custom Potion with Custom Effect
     // Richness I (12.5 seconds)

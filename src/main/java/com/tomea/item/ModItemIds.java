@@ -14,6 +14,8 @@ public class ModItemIds {
 
     public static final ResourceKey<Item> TOMEA_BONE_MEAL = create("tomea_bone_meal");
 
+    public static final ResourceKey<Item> FIRO_SWORD = create("firo_sword");
+
     public static ResourceKey<Item> create(String name) {
         // Create the item key.
         return ResourceKey.create(Registries.ITEM, TomeaBlox.id(name));
