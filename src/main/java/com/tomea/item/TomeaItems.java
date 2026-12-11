@@ -41,7 +41,7 @@ public class TomeaItems {
 
         return item;
     }
-
+/*
     // Custom Weapon
     public static final ToolMaterial FIRO_SWORD_MATERIAL = new ToolMaterial(
             BlockTags.INCORRECT_FOR_DIAMOND_TOOL, // or your own TagKey<Block>
@@ -53,13 +53,13 @@ public class TomeaItems {
     );
     public static final Item FIRO_SWORD = Registry.register(
             BuiltInRegistries.ITEM,
-            ModItemIds.FIRO_SWORD, // <-- changed here
+            ModItemIds.FIRO_SWORD,
             new Item(new Item.Properties()
                     .setId(ModItemIds.FIRO_SWORD) // <-- and changed here
                     .sword(FIRO_SWORD_MATERIAL, 3.0F, -2.4F)
             )
     );
-
+*/
     // Custom Food (Compostable)
     public static final FoodProperties TOMEA_APPLE_FOOD = new FoodProperties.Builder()
             .nutrition(4)

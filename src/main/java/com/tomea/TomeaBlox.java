@@ -2,6 +2,7 @@ package com.tomea;
 
 import com.tomea.block.TomeaHeadBlock;
 import com.tomea.effects.TomeaEffects;
+import com.tomea.item.TomeaCombatItems;
 import com.tomea.item.TomeaItems;
 import net.fabricmc.api.ModInitializer;
 
@@ -25,6 +26,7 @@ public class TomeaBlox implements ModInitializer {
 		TomeaItems.initialize();
 		ModItemGroups.initialize();
 		TomeaEffects.initialize();
+		TomeaCombatItems.initialize();
 
 		LOGGER.info("Hello TomeaBlox");
 	}

@@ -10,5 +10,7 @@
   "item.minecraft.splash_potion.effect.richness": "Splash Potion of Richness",
   "item.minecraft.lingering_potion.effect.richness": "Lingering Potion of Richness",
   "item.minecraft.tipped_arrow.effect.richness": "Arrow of Richness",
-  "item.tomeablox.firo_sword": "Firo Sword"
+  "item.tomeablox.firo_sword": "Firo Sword",
+  "item.tomeablox.firo_axe": "Firo Axe",
+  "item.tomeablox.firo_pickaxe": "Firo Pickaxe"
 }

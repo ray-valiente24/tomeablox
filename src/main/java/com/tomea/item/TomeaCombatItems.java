@@ -1,0 +1,76 @@
+package com.tomea.item;
+
+import com.tomea.TomeaBlox;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ToolMaterial;
+
+public class TomeaCombatItems {
+
+
+    /*
+    *  Don't Forget the JSONs in
+    *  .\src\main\resources\data\minecraft\tags\item
+    */
+
+    // Custom Sword
+    public static final ToolMaterial FIRO_SWORD_MATERIAL = new ToolMaterial(
+            BlockTags.INCORRECT_FOR_DIAMOND_TOOL, // or your own TagKey<Block>
+            512, // durability
+            5.0F, // speed
+            496.0F, // attack damage bonus (1.0 base + 496.0 + 3.0 sword = 500.0 total damage)
+            22, // enchantment value
+            ItemTags.DIAMOND_TOOL_MATERIALS // or your own TagKey<Item> for anvil repairs
+    );
+    public static final Item FIRO_SWORD = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_SWORD,
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_SWORD) // <-- and changed here
+                    .sword(FIRO_SWORD_MATERIAL, 3.0F, -2.4F)
+            )
+    );
+
+    // Custom Axe
+    public static final ToolMaterial FIRO_AXE_MATERIAL = new ToolMaterial(
+            BlockTags.INCORRECT_FOR_DIAMOND_TOOL,
+            512,   // durability
+            8.0F,  // mining speed (Diamond is 8.0F, Iron is 6.0F)
+            3.0F,  // attack damage bonus (1.0 base + 3.0 material + 5.0 axe = 9.0 total attack damage, matching Diamond Axe)
+            22,    // enchantment value
+            ItemTags.DIAMOND_TOOL_MATERIALS
+    );
+    public static final Item FIRO_AXE = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_AXE,
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_AXE)
+                    .axe(FIRO_AXE_MATERIAL, 5.0F, -3.0F)
+            )
+    );
+
+    // Custom Pickaxe
+    public static final ToolMaterial FIRO_PICKAXE_MATERIAL = new ToolMaterial(
+            BlockTags.INCORRECT_FOR_NETHERITE_TOOL, // allows mining Obsidian & Ancient Debris (use INCORRECT_FOR_DIAMOND_TOOL for Diamond tier)
+            1561,  // durability (1561 = Diamond, 512 = your Axe)
+            9.0F,  // mining speed (8.0F = Diamond, 9.0F = Netherite)
+            1.0F,  // attack damage bonus (1.0 base + 1.0 material + 1.0 pickaxe = 3.0 total damage)
+            22,    // enchantment value
+            ItemTags.DIAMOND_TOOL_MATERIALS // repair item tag
+    );
+    public static final Item FIRO_PICKAXE = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_PICKAXE,
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_PICKAXE)
+                    .pickaxe(FIRO_PICKAXE_MATERIAL, 1.0F, -2.8F)
+            )
+    );
+
+    public static void initialize() {
+        TomeaBlox.LOGGER.info("Registering Combat Items for " + TomeaBlox.MOD_ID);
+    }
+}
