@@ -88,6 +88,24 @@ public class TomeaCombatItems {
             )
     );
 
+    // Custom Hoe
+    public static final ToolMaterial FIRO_HOE_MATERIAL = new ToolMaterial(
+            BlockTags.INCORRECT_FOR_DIAMOND_TOOL,
+            512,   // durability
+            8.0F,  // mining speed (for leaves, hay bales, sponges, sculk)
+            0.0F,  // attack damage bonus
+            22,    // enchantment value
+            ItemTags.DIAMOND_TOOL_MATERIALS
+    );
+    public static final Item FIRO_HOE = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_HOE,
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_HOE)
+                    .hoe(FIRO_HOE_MATERIAL, 0.0F, 0.0F)
+            )
+    );
+
     public static void initialize() {
         TomeaBlox.LOGGER.info("Registering Combat Items for " + TomeaBlox.MOD_ID);
     }

@@ -41,6 +41,7 @@ public class ModItemGroups {
                         entries.accept(TomeaCombatItems.FIRO_AXE);
                         entries.accept(TomeaCombatItems.FIRO_PICKAXE);
                         entries.accept(TomeaCombatItems.FIRO_SHOVEL);
+                        entries.accept(TomeaCombatItems.FIRO_HOE);
                     })
 
                     .build()
@@ -56,6 +57,7 @@ public class ModItemGroups {
             entries.insertAfter(Items.NETHERITE_SHOVEL, TomeaCombatItems.FIRO_SHOVEL);
             entries.insertAfter(Items.NETHERITE_PICKAXE, TomeaCombatItems.FIRO_PICKAXE);
             entries.insertAfter(Items.NETHERITE_AXE, TomeaCombatItems.FIRO_AXE);
+            entries.insertAfter(Items.NETHERITE_HOE, TomeaCombatItems.FIRO_HOE);
         });
 
         TomeaBlox.LOGGER.info("Registering Creative Tabs for " + TomeaBlox.MOD_ID);
