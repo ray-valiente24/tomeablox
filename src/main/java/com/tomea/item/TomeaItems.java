@@ -41,25 +41,7 @@ public class TomeaItems {
 
         return item;
     }
-/*
-    // Custom Weapon
-    public static final ToolMaterial FIRO_SWORD_MATERIAL = new ToolMaterial(
-            BlockTags.INCORRECT_FOR_DIAMOND_TOOL, // or your own TagKey<Block>
-            512, // durability
-            5.0F, // speed
-            496.0F, // attack damage bonus (1.0 base + 496.0 + 3.0 sword = 500.0 total damage)
-            22, // enchantment value
-            ItemTags.DIAMOND_TOOL_MATERIALS // or your own TagKey<Item> for anvil repairs
-    );
-    public static final Item FIRO_SWORD = Registry.register(
-            BuiltInRegistries.ITEM,
-            ModItemIds.FIRO_SWORD,
-            new Item(new Item.Properties()
-                    .setId(ModItemIds.FIRO_SWORD) // <-- and changed here
-                    .sword(FIRO_SWORD_MATERIAL, 3.0F, -2.4F)
-            )
-    );
-*/
+
     // Custom Food (Compostable)
     public static final FoodProperties TOMEA_APPLE_FOOD = new FoodProperties.Builder()
             .nutrition(4)

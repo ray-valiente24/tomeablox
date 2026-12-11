@@ -6,8 +6,12 @@ import com.tomea.item.TomeaCombatItems;
 import com.tomea.item.TomeaItems;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
+import net.minecraft.ChatFormatting;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
+import net.minecraft.server.level.ServerPlayer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -29,6 +33,14 @@ public class TomeaBlox implements ModInitializer {
 		TomeaCombatItems.initialize();
 
 		LOGGER.info("Hello TomeaBlox");
+
+		ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
+			ServerPlayer player = handler.getPlayer();
+			player.sendSystemMessage(
+					Component.literal("Welcome to TomeaBlox, " + player.getName().getString() + "!")
+							.withStyle(ChatFormatting.GOLD)
+			);
+		});
 	}
 
 	public static Identifier id(String path) {

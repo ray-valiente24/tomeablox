@@ -5,9 +5,13 @@
     "#": "tomeablox:tomea_head_block",
     "S": "minecraft:stick"
   },
-  "pattern": ["##", "#S", " S"],
+  "pattern": [
+    "###",
+    " S ",
+    " S "
+  ],
   "result": {
-    "id": "tomeablox:firo_axe",
+    "id": "tomeablox:firo_pickaxe",
     "count": 1
   }
 }

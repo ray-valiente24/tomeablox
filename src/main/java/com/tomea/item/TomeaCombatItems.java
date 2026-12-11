@@ -70,6 +70,24 @@ public class TomeaCombatItems {
             )
     );
 
+    // Custom Shovel
+    public static final ToolMaterial FIRO_SHOVEL_MATERIAL = new ToolMaterial(
+            BlockTags.INCORRECT_FOR_DIAMOND_TOOL, // mining tier
+            512,   // durability
+            8.0F,  // digging speed (8.0F = Diamond, 9.0F = Netherite)
+            1.5F,  // attack damage bonus
+            22,    // enchantment value
+            ItemTags.DIAMOND_TOOL_MATERIALS // anvil repair item tag
+    );
+    public static final Item FIRO_SHOVEL = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_SHOVEL,
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_SHOVEL)
+                    .shovel(FIRO_SHOVEL_MATERIAL, 1.5F, -3.0F) // <-- Connected right here!
+            )
+    );
+
     public static void initialize() {
         TomeaBlox.LOGGER.info("Registering Combat Items for " + TomeaBlox.MOD_ID);
     }

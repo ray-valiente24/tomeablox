@@ -4,11 +4,13 @@ import com.tomea.block.ModBlocks;
 import com.tomea.block.TomeaHeadBlock;
 import com.tomea.item.TomeaCombatItems;
 import com.tomea.item.TomeaItems;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.alchemy.PotionContents;
@@ -38,12 +40,24 @@ public class ModItemGroups {
                         entries.accept(TomeaCombatItems.FIRO_SWORD);
                         entries.accept(TomeaCombatItems.FIRO_AXE);
                         entries.accept(TomeaCombatItems.FIRO_PICKAXE);
+                        entries.accept(TomeaCombatItems.FIRO_SHOVEL);
                     })
 
                     .build()
     );
 
     public static void initialize() {
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT).register(entries -> {
+            entries.insertAfter(Items.NETHERITE_SWORD, TomeaCombatItems.FIRO_SWORD);
+            entries.insertAfter(Items.NETHERITE_AXE, TomeaCombatItems.FIRO_AXE);
+        });
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(entries -> {
+            entries.insertAfter(Items.NETHERITE_SHOVEL, TomeaCombatItems.FIRO_SHOVEL);
+            entries.insertAfter(Items.NETHERITE_PICKAXE, TomeaCombatItems.FIRO_PICKAXE);
+            entries.insertAfter(Items.NETHERITE_AXE, TomeaCombatItems.FIRO_AXE);
+        });
+
         TomeaBlox.LOGGER.info("Registering Creative Tabs for " + TomeaBlox.MOD_ID);
     }
 }

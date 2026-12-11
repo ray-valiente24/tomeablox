@@ -24,6 +24,10 @@ public class ModItemIds {
             Registries.ITEM,
             Identifier.fromNamespaceAndPath("tomeablox", "firo_pickaxe")
     );
+    public static final ResourceKey<Item> FIRO_SHOVEL = ResourceKey.create(
+            Registries.ITEM,
+            Identifier.fromNamespaceAndPath("tomeablox", "firo_shovel")
+    );
 
     public static ResourceKey<Item> create(String name) {
         // Create the item key.
