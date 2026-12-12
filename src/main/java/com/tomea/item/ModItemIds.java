@@ -33,6 +33,24 @@ public class ModItemIds {
             Identifier.fromNamespaceAndPath("tomeablox", "firo_hoe")
     );
 
+    public static final ResourceKey<Item> FIRO_HELMET = ResourceKey.create(
+            Registries.ITEM,
+            Identifier.fromNamespaceAndPath("tomeablox", "firo_helmet")
+    );
+    public static final ResourceKey<Item> FIRO_CHESTPLATE = ResourceKey.create(
+            Registries.ITEM,
+            Identifier.fromNamespaceAndPath("tomeablox", "firo_chestplate")
+    );
+    public static final ResourceKey<Item> FIRO_LEGGINGS = ResourceKey.create(
+            Registries.ITEM,
+            Identifier.fromNamespaceAndPath("tomeablox", "firo_leggings")
+    );
+    public static final ResourceKey<Item> FIRO_BOOTS = ResourceKey.create(
+            Registries.ITEM,
+            Identifier.fromNamespaceAndPath("tomeablox", "firo_boots")
+    );
+
+
     public static ResourceKey<Item> create(String name) {
         // Create the item key.
         return ResourceKey.create(Registries.ITEM, TomeaBlox.id(name));

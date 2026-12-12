@@ -7,6 +7,7 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ToolMaterial;
+import net.minecraft.world.item.equipment.ArmorType;
 
 public class TomeaCombatItems {
 
@@ -105,6 +106,45 @@ public class TomeaCombatItems {
                     .hoe(FIRO_HOE_MATERIAL, 0.0F, 0.0F)
             )
     );
+
+    // Custom Armor
+    public static final Item FIRO_HELMET = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_HELMET,
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_HELMET)
+                    .humanoidArmor(FiroArmorMaterial.INSTANCE, ArmorType.HELMET)
+                    .durability(ArmorType.HELMET.getDurability(FiroArmorMaterial.BASE_DURABILITY))
+            )
+    );
+    public static final Item FIRO_CHESTPLATE = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_CHESTPLATE,
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_CHESTPLATE)
+                    .humanoidArmor(FiroArmorMaterial.INSTANCE, ArmorType.CHESTPLATE)
+                    .durability(ArmorType.CHESTPLATE.getDurability(FiroArmorMaterial.BASE_DURABILITY))
+            )
+    );
+    public static final Item FIRO_LEGGINGS = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_LEGGINGS,
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_LEGGINGS)
+                    .humanoidArmor(FiroArmorMaterial.INSTANCE, ArmorType.LEGGINGS)
+                    .durability(ArmorType.LEGGINGS.getDurability(FiroArmorMaterial.BASE_DURABILITY))
+            )
+    );
+    public static final Item FIRO_BOOTS = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_BOOTS,
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_BOOTS)
+                    .humanoidArmor(FiroArmorMaterial.INSTANCE, ArmorType.BOOTS)
+                    .durability(ArmorType.BOOTS.getDurability(FiroArmorMaterial.BASE_DURABILITY))
+            )
+    );
+
 
     public static void initialize() {
         TomeaBlox.LOGGER.info("Registering Combat Items for " + TomeaBlox.MOD_ID);

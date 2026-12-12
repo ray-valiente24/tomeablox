@@ -1,0 +1,13 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "tomeablox:firo" }
+    ],
+    "humanoid_baby": [
+      { "texture": "tomeablox:firo" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "tomeablox:firo" }
+    ]
+  }
+}
