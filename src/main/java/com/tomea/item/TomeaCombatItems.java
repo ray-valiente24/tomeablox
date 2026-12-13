@@ -107,6 +107,7 @@ public class TomeaCombatItems {
             )
     );
 
+    // TODO: Add armor recipes and repairing
     // Custom Armor
     public static final Item FIRO_HELMET = Registry.register(
             BuiltInRegistries.ITEM,
