@@ -107,7 +107,35 @@ public class TomeaCombatItems {
             )
     );
 
-    // TODO: Add armor recipes and repairing
+    // Custom Spear
+    public static final ToolMaterial FIRO_SPEAR_MATERIAL = new ToolMaterial(
+            BlockTags.INCORRECT_FOR_DIAMOND_TOOL,
+            1561,  // durability (Diamond = 1561, Netherite = 2031)
+            8.0F,  // mining speed
+            3.0F,  // attack damage bonus
+            22,    // enchantment value
+            FiroArmorMaterial.REPAIRS_FIRO_ARMOR // repairs with Tomea Coins in an anvil
+    );
+    public static final Item FIRO_SPEAR = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.FIRO_SPEAR,
+            new Item(new Item.Properties()
+                    .setId(ModItemIds.FIRO_SPEAR)
+                    .spear(
+                            FIRO_SPEAR_MATERIAL,
+                            0.85F,  // attack speed modifier
+                            1.0F,   // kinetic damage multiplier
+                            0.5F,   // charge delay (seconds before kinetic attack activates)
+                            3.5F,   // max dismount time (seconds)
+                            7.5F,   // min dismount speed (blocks/sec)
+                            7.0F,   // max knockback time (seconds)
+                            5.1F,   // min knockback speed (blocks/sec)
+                            10.5F,  // max kinetic damage time (seconds)
+                            4.6F    // min kinetic damage speed (blocks/sec)
+                    )
+            )
+    );
+
     // Custom Armor
     public static final Item FIRO_HELMET = Registry.register(
             BuiltInRegistries.ITEM,

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "tomeablox:tomea_coin",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "  #",
+    " S ",
+    "S  "
+  ],
+  "result": {
+    "id": "tomeablox:firo_spear",
+    "count": 1
+  }
+}

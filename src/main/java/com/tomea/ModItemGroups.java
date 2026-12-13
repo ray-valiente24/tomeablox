@@ -44,6 +44,7 @@ public class ModItemGroups {
                         entries.accept(TomeaCombatItems.FIRO_PICKAXE);
                         entries.accept(TomeaCombatItems.FIRO_SHOVEL);
                         entries.accept(TomeaCombatItems.FIRO_HOE);
+                        entries.accept(TomeaCombatItems.FIRO_SPEAR);
                         entries.accept(TomeaCombatItems.FIRO_HELMET);
                         entries.accept(TomeaCombatItems.FIRO_CHESTPLATE);
                         entries.accept(TomeaCombatItems.FIRO_LEGGINGS);
@@ -67,6 +68,7 @@ public class ModItemGroups {
         });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT).register(entries -> {
             entries.insertAfter(Items.NETHERITE_SWORD, TomeaCombatItems.FIRO_SWORD);
+            entries.insertAfter(Items.NETHERITE_SPEAR, TomeaCombatItems.FIRO_SPEAR);
             entries.insertAfter(Items.NETHERITE_AXE, TomeaCombatItems.FIRO_AXE);
             entries.insertAfter(Items.NETHERITE_BOOTS,
                     TomeaCombatItems.FIRO_HELMET,
