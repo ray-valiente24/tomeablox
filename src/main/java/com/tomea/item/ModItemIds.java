@@ -54,6 +54,11 @@ public class ModItemIds {
             Identifier.fromNamespaceAndPath("tomeablox", "firo_boots")
     );
 
+    public static final ResourceKey<Item> OIL_BUCKET = ResourceKey.create(
+            Registries.ITEM,
+            Identifier.fromNamespaceAndPath("tomeablox", "oil_bucket")
+    );
+
 
     public static ResourceKey<Item> create(String name) {
         // Create the item key.

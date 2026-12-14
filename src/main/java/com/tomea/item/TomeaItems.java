@@ -2,6 +2,7 @@ package com.tomea.item;
 
 import com.tomea.TomeaBlox;
 import com.tomea.effects.TomeaEffects;
+import com.tomea.fluid.ModFluids;
 import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
@@ -14,6 +15,7 @@ import net.minecraft.tags.ItemTags;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ToolMaterial;
@@ -91,6 +93,19 @@ public class TomeaItems {
             TomeaBlox.id("strong_richness"),
             new Potion("richness",
                     new MobEffectInstance(TomeaEffects.RICHNESS, 120, 1)
+            )
+    );
+
+    // Oil
+    public static final Item OIL_BUCKET = Registry.register(
+            BuiltInRegistries.ITEM,
+            ModItemIds.OIL_BUCKET,
+            new BucketItem(
+                    ModFluids.OIL_STILL,
+                    new Item.Properties()
+                            .setId(ModItemIds.OIL_BUCKET)
+                            .craftRemainder(Items.BUCKET)
+                            .stacksTo(1)
             )
     );
 

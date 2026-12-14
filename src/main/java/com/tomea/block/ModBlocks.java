@@ -2,6 +2,7 @@ package com.tomea.block;
 
 import com.tomea.TomeaBlox;
 
+import com.tomea.fluid.ModFluids;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -9,20 +10,25 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.LiquidBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.function.Function;
 
 public class ModBlocks {
-    public static final Block TOMEA_HEAD_BLOCK = registerBlock(
-            "tomea_head_block",
-            TomeaHeadBlock::new,
-            BlockBehaviour.Properties.of()
-                    .strength(2.5f)
-                    .sound(SoundType.STONE)
-                    .strength(2.0f)
+
+    // for Oil
+    public static final Block OIL = Registry.register(
+            BuiltInRegistries.BLOCK,
+            ModBlockIds.OIL,
+            new LiquidBlock(
+                    ModFluids.OIL_STILL,
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.WATER).setId(ModBlockIds.OIL)
+            )
     );
+
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> factory, BlockBehaviour.Properties properties) {
         ResourceKey<Block> blockKey = ResourceKey.create(Registries.BLOCK, TomeaBlox.id(name));
@@ -35,6 +41,7 @@ public class ModBlocks {
     }
 
     public static void initialize() {
+
         TomeaBlox.LOGGER.info("Registering Blocks for " + TomeaBlox.MOD_ID);
     }
 }

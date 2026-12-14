@@ -29,6 +29,7 @@ public class ModItemGroups {
                         // Blocks
                         entries.accept(TomeaHeadBlock.TOMEA_HEAD_BLOCK);
                         entries.accept(TomeaItems.TOMEA_COIN);
+                        entries.accept(TomeaItems.OIL_BUCKET);
 
                         // Culinary
                         entries.accept(TomeaItems.TOMEA_APPLE);
@@ -49,6 +50,7 @@ public class ModItemGroups {
                         entries.accept(TomeaCombatItems.FIRO_CHESTPLATE);
                         entries.accept(TomeaCombatItems.FIRO_LEGGINGS);
                         entries.accept(TomeaCombatItems.FIRO_BOOTS);
+
                     })
 
                     .build()

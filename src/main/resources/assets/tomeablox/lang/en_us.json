@@ -19,5 +19,7 @@
   "item.tomeablox.firo_chestplate": "Firo Chestplate",
   "item.tomeablox.firo_leggings": "Firo Leggings",
   "item.tomeablox.firo_boots": "Firo Boots",
-  "item.tomeablox.firo_spear": "Firo Spear"
+  "item.tomeablox.firo_spear": "Firo Spear",
+  "block.tomeablox.oil": "Oil",
+  "item.tomeablox.oil_bucket": "Oil Bucket"
 }
