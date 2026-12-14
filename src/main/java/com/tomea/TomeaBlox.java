@@ -8,12 +8,17 @@ import com.tomea.item.TomeaCombatItems;
 import com.tomea.item.TomeaItems;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.level.storage.loot.BuiltInLootTables;
+import net.minecraft.world.level.storage.loot.LootPool;
+import net.minecraft.world.level.storage.loot.entries.LootItem;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -30,6 +35,23 @@ public class TomeaBlox implements ModInitializer {
 
 		TomeaHeadBlock.initialize();
 		TomeaItems.initialize();
+		// For oil loot in buried treasures.
+		LootTableEvents.MODIFY.register((key, tableBuilder, source, registries) -> {
+			// Only modify built-in vanilla loot tables (not custom datapack overrides)
+			if (source.isBuiltin() && (
+					key.equals(BuiltInLootTables.BURIED_TREASURE) ||
+							key.equals(BuiltInLootTables.SHIPWRECK_TREASURE) ||
+							key.equals(BuiltInLootTables.SIMPLE_DUNGEON) ||
+							key.equals(BuiltInLootTables.DESERT_PYRAMID)
+			)) {
+				LootPool.Builder poolBuilder = LootPool.lootPool()
+						.setRolls(ContextIntProviders.exactly(1)) // Guaranteed 1 roll = 100% chance!
+						.add(LootItem.lootTableItem(TomeaItems.OIL_BUCKET));
+
+				tableBuilder.withPool(poolBuilder);
+			}
+		});
+
 		ModItemGroups.initialize();
 		TomeaEffects.initialize();
 		TomeaCombatItems.initialize();
