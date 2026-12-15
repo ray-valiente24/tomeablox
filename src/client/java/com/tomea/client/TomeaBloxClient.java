@@ -38,7 +38,6 @@ public class TomeaBloxClient implements ClientModInitializer {
 			}
 		});
 
-		ModEntityModelLayers.registerModelLayers();
 		EntityRenderers.register(ModEntityTypes.TOMEA_GOLEM, TomeaGolemRenderer::new);
 	}
 }
