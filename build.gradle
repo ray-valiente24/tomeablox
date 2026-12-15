@@ -46,7 +46,7 @@ dependencies {
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
 	// GeckoLib
-	modImplementation "com.geckolib:geckolib-fabric-26.3:5.5.8"
+	implementation "com.geckolib:geckolib-fabric-26.3:5.5.7"
 }
 
 processResources {
