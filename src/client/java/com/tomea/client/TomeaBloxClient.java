@@ -1,5 +1,7 @@
 package com.tomea.client;
 
+import com.tomea.client.entity.TomeaGolemRenderer;
+import com.tomea.entity.ModEntityTypes;
 import com.tomea.fluid.ModFluids;
 import com.tomea.item.TomeaItems;
 import net.fabricmc.api.ClientModInitializer;
@@ -8,6 +10,7 @@ import net.fabricmc.fabric.api.client.render.fluid.v1.FluidRenderingRegistry;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.color.block.BlockTintSources;
 import net.minecraft.client.renderer.block.FluidModel;
+import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -34,5 +37,8 @@ public class TomeaBloxClient implements ClientModInitializer {
 				list.add(Component.translatable("itemTooltip.tomeablox.tomea_coin").withStyle(ChatFormatting.GOLD));
 			}
 		});
+
+		ModEntityModelLayers.registerModelLayers();
+		EntityRenderers.register(ModEntityTypes.TOMEA_GOLEM, TomeaGolemRenderer::new);
 	}
 }

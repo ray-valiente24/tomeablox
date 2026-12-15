@@ -21,5 +21,6 @@
   "item.tomeablox.firo_boots": "Firo Boots",
   "item.tomeablox.firo_spear": "Firo Spear",
   "block.tomeablox.oil": "Oil",
-  "item.tomeablox.oil_bucket": "Oil Bucket"
+  "item.tomeablox.oil_bucket": "Oil Bucket",
+  "entity.tomeablox.tomea_golem": "Tomea Golem"
 }

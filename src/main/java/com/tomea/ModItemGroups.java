@@ -15,7 +15,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.alchemy.PotionContents;
 
-// TODO: Add workstations
+// TODO: Add entity using GeckoLib
 
 public class ModItemGroups {
     public static final CreativeModeTab TOMEAS_WINE_TAB = Registry.register(
