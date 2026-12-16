@@ -59,6 +59,11 @@ public class ModItemIds {
             Identifier.fromNamespaceAndPath("tomeablox", "oil_bucket")
     );
 
+    public static final ResourceKey<Item> TOMEA_GOLEM_SPAWN_EGG = ResourceKey.create(
+            Registries.ITEM,
+            Identifier.fromNamespaceAndPath("tomeablox", "tomea_golem_spawn_egg")
+    );
+
 
     public static ResourceKey<Item> create(String name) {
         // Create the item key.

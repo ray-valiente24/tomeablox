@@ -49,6 +49,8 @@ public class ModItemGroups {
                         entries.accept(TomeaCombatItems.FIRO_LEGGINGS);
                         entries.accept(TomeaCombatItems.FIRO_BOOTS);
 
+                        // Eggs
+                        entries.accept(TomeaItems.TOMEA_GOLEM_SPAWN_EGG);
                     })
 
                     .build()
@@ -78,6 +80,9 @@ public class ModItemGroups {
             );
         });
 
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.SPAWN_EGGS).register(entries -> {
+            entries.insertAfter(Items.IRON_GOLEM_SPAWN_EGG, TomeaItems.TOMEA_GOLEM_SPAWN_EGG);
+        });
 
         TomeaBlox.LOGGER.info("Registering Creative Tabs for " + TomeaBlox.MOD_ID);
     }
