@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" P ", "SCS"],
+  "key": {
+    "P": "minecraft:carved_pumpkin",
+    "S": "minecraft:stick",
+    "C": "tomeablox:tomea_coin"
+  },
+  "result": {
+    "id": "tomeablox:tomea_golem_spawn_egg",
+    "count": 1
+  }
+}
