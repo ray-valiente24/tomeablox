@@ -5,10 +5,13 @@ import com.geckolib.animatable.instance.AnimatableInstanceCache;
 import com.geckolib.animatable.manager.AnimatableManager;
 import com.geckolib.animation.AnimationController;
 import com.geckolib.animation.RawAnimation;
+import com.geckolib.animation.object.PlayState;
 import com.geckolib.util.GeckoLibUtil;
 import com.tomea.item.TomeaItems;
 
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.PathfinderMob;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -29,6 +32,7 @@ public class TomeaGolemEntity extends PathfinderMob implements GeoEntity {
     // Pre-builds the animation triggers (these names must match the animations inside your Blockbench .animation.json)
     protected static final RawAnimation WALK_ANIM = RawAnimation.begin().thenLoop("animation.tomea_golem.walk");
     protected static final RawAnimation IDLE_ANIM = RawAnimation.begin().thenLoop("animation.tomea_golem.idle");
+    protected static final RawAnimation ATTACK_ANIM = RawAnimation.begin().thenPlay("animation.tomea_golem.attack");
 
     public TomeaGolemEntity(Level world) {
         this(ModEntityTypes.TOMEA_GOLEM, world);
@@ -52,7 +56,7 @@ public class TomeaGolemEntity extends PathfinderMob implements GeoEntity {
     @Override
     protected void registerGoals() {
         this.goalSelector.addGoal(0, new FloatGoal(this));
-        this.goalSelector.addGoal(1, new MeleeAttackGoal(this, 1.0, true));
+        this.goalSelector.addGoal(1, new SpinAttackGoal(this, 1.0, true));
         this.goalSelector.addGoal(2, new TemptGoal(this, 1.1, Ingredient.of(TomeaItems.TOMEA_APPLE, TomeaItems.TOMEA_COIN), false));
         this.goalSelector.addGoal(3, new RandomStrollGoal(this, 0.8));
         this.goalSelector.addGoal(4, new LookAtPlayerGoal(this, Player.class, 6.0F));
@@ -69,6 +73,8 @@ public class TomeaGolemEntity extends PathfinderMob implements GeoEntity {
         controllers.add(new AnimationController<>("main_controller", 5, event ->
                 event.isMoving() ? event.setAndContinue(WALK_ANIM) : event.setAndContinue(IDLE_ANIM)
         ));
+        controllers.add(new AnimationController<>("attack_controller", 2, event -> PlayState.STOP)
+                .triggerableAnim("attack", ATTACK_ANIM));
     }
 
     // Gives GeckoLib access to this entity's animation cache
@@ -76,4 +82,45 @@ public class TomeaGolemEntity extends PathfinderMob implements GeoEntity {
     public AnimatableInstanceCache getAnimatableInstanceCache() {
         return this.cache;
     }
+
+    private static class SpinAttackGoal extends MeleeAttackGoal {
+        private final TomeaGolemEntity golem;
+        private int spinTicks = -1;
+        private int cooldownTicks = 0;
+        private LivingEntity pendingTarget;
+
+        public SpinAttackGoal(TomeaGolemEntity golem, double speedModifier, boolean followingTargetEvenIfNotSeen) {
+            super(golem, speedModifier, followingTargetEvenIfNotSeen);
+            this.golem = golem;
+        }
+
+        @Override
+        protected void checkAndPerformAttack(LivingEntity target) {
+            if (this.spinTicks < 0 && this.cooldownTicks <= 0 && this.golem.isWithinMeleeAttackRange(target) && this.golem.getSensing().hasLineOfSight(target)) {
+                this.pendingTarget = target;
+                this.spinTicks = 30;
+                this.golem.triggerAnim("attack_controller", "attack");
+            }
+        }
+
+        @Override
+        public void tick() {
+            super.tick();
+            if (this.cooldownTicks > 0) {
+                this.cooldownTicks--;
+            }
+            if (this.spinTicks > 0) {
+                this.spinTicks--;
+                if (this.spinTicks == 0) {
+                    if (this.pendingTarget != null && this.pendingTarget.isAlive() && this.golem.isWithinMeleeAttackRange(this.pendingTarget)) {
+                        this.golem.doHurtTarget((ServerLevel) this.golem.level(), this.pendingTarget);
+                    }
+                    this.pendingTarget = null;
+                    this.spinTicks = -1;
+                    this.cooldownTicks = 20;
+                }
+            }
+        }
+    }
+
 }
