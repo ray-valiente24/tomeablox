@@ -9,7 +9,12 @@ import com.geckolib.animation.object.PlayState;
 import com.geckolib.util.GeckoLibUtil;
 import com.tomea.item.TomeaItems;
 
+import com.tomea.sound.ModSounds;
+import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.PathfinderMob;
@@ -22,9 +27,12 @@ import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.state.BlockState;
 
 // PathfinderMob gives the entity walking/pathfinding AI; GeoEntity hooks it into GeckoLib's animation system
 public class TomeaGolemEntity extends PathfinderMob implements GeoEntity {
+    // To avoid confusion in meaning of "lookAtNearbyPlayersGoal"
+    private Goal lookAtNearbyPlayersGoal;
 
     // Stores separate animation progress for each spawned Tomea Golem so they don't all animate in sync
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
@@ -59,7 +67,8 @@ public class TomeaGolemEntity extends PathfinderMob implements GeoEntity {
         this.goalSelector.addGoal(1, new SpinAttackGoal(this, 1.0, true));
         this.goalSelector.addGoal(2, new TemptGoal(this, 1.1, Ingredient.of(TomeaItems.TOMEA_APPLE, TomeaItems.TOMEA_COIN), false));
         this.goalSelector.addGoal(3, new RandomStrollGoal(this, 0.8));
-        this.goalSelector.addGoal(4, new LookAtPlayerGoal(this, Player.class, 6.0F));
+        this.lookAtNearbyPlayersGoal = new LookAtPlayerGoal(this, Player.class, 6.0F);
+        this.goalSelector.addGoal(4, this.lookAtNearbyPlayersGoal);
         this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
 
         // Neutral AI: fights back when attacked, and hunts hostile Monsters (Zombies, Skeletons, etc.)
@@ -114,6 +123,7 @@ public class TomeaGolemEntity extends PathfinderMob implements GeoEntity {
                 if (this.spinTicks == 0) {
                     if (this.pendingTarget != null && this.pendingTarget.isAlive() && this.golem.isWithinMeleeAttackRange(this.pendingTarget)) {
                         this.golem.doHurtTarget((ServerLevel) this.golem.level(), this.pendingTarget);
+                        this.golem.playSound(ModSounds.TOMEA_GOLEM_ATTACK, 1.0F, 1.0F);
                     }
                     this.pendingTarget = null;
                     this.spinTicks = -1;
@@ -123,4 +133,17 @@ public class TomeaGolemEntity extends PathfinderMob implements GeoEntity {
         }
     }
 
+    // Sounds
+    @Override
+    protected void playStepSound(BlockPos pos, BlockState state) {
+        this.playSound(SoundEvents.IRON_GOLEM_STEP, 1.0F, 1.0F);
+    }
+    @Override
+    protected SoundEvent getHurtSound(DamageSource source) {
+        return SoundEvents.IRON_GOLEM_HURT;
+    }
+    @Override
+    protected SoundEvent getDeathSound() {
+        return SoundEvents.IRON_GOLEM_DEATH;
+    }
 }

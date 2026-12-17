@@ -1,0 +1,8 @@
+{
+  "entity.tomea_golem.attack": {
+    "subtitle": "subtitles.tomeablox.entity.tomea_golem.attack",
+    "sounds": [
+      "tomeablox:entity/tomea_golem/attack"
+    ]
+  }
+}
