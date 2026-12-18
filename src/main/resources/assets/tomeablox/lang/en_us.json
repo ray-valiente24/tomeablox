@@ -24,5 +24,7 @@
   "item.tomeablox.oil_bucket": "Oil Bucket",
   "entity.tomeablox.tomea_golem": "Tomea Golem",
   "item.tomeablox.tomea_golem_spawn_egg": "Tomea Golem Spawn Egg",
-  "subtitles.tomeablox.entity.tomea_golem.attack": "Tomea Golem attacks"
+  "subtitles.tomeablox.entity.tomea_golem.attack": "Tomea Golem attacks",
+  "block.tomeablox.coin_crate": "Coin Crate",
+  "container.tomeablox.coin_crate": "Coin Crate"
 }

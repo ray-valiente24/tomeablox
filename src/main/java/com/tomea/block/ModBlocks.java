@@ -6,6 +6,7 @@ import com.tomea.fluid.ModFluids;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -27,6 +28,13 @@ public class ModBlocks {
                     ModFluids.OIL_STILL,
                     BlockBehaviour.Properties.ofFullCopy(Blocks.WATER).setId(ModBlockIds.OIL)
             )
+    );
+
+
+    public static final Block COIN_CRATE = registerBlock(
+            "coin_crate",
+            CoinCrate::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BARREL)
     );
 
 

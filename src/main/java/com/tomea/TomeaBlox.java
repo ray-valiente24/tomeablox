@@ -2,6 +2,7 @@ package com.tomea;
 
 import com.tomea.block.ModBlocks;
 import com.tomea.block.TomeaHeadBlock;
+import com.tomea.block.entity.ModBlockEntities;
 import com.tomea.effects.TomeaEffects;
 import com.tomea.entity.ModEntityTypes;
 import com.tomea.fluid.ModFluids;
@@ -63,6 +64,7 @@ public class TomeaBlox implements ModInitializer {
 		ModBlocks.initialize();
 		ModEntityTypes.initialize();
 		ModSounds.initialize();
+		ModBlockEntities.initialize();
 
 		LOGGER.info("Hello TomeaBlox");
 
