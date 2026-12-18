@@ -26,5 +26,6 @@
   "item.tomeablox.tomea_golem_spawn_egg": "Tomea Golem Spawn Egg",
   "subtitles.tomeablox.entity.tomea_golem.attack": "Tomea Golem attacks",
   "block.tomeablox.coin_crate": "Coin Crate",
-  "container.tomeablox.coin_crate": "Coin Crate"
+  "container.tomeablox.coin_crate": "Coin Crate",
+  "entity.minecraft.villager.tomeablox.tomea_merchant": "Tomea Merchant"
 }

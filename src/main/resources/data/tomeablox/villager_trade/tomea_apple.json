@@ -1,0 +1,13 @@
+{
+  "wants": {
+    "id": "tomeablox:tomea_coin",
+    "count": 6
+  },
+  "gives": {
+    "id": "tomeablox:tomea_apple",
+    "count": 1
+  },
+  "max_uses": 8,
+  "xp": 5,
+  "reputation_discount": 0.05
+}

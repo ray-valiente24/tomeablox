@@ -2,6 +2,7 @@ package com.tomea;
 
 import com.tomea.block.ModBlocks;
 import com.tomea.block.TomeaHeadBlock;
+import com.tomea.block.entity.CoinCrateBlockEntity;
 import com.tomea.item.TomeaCombatItems;
 import com.tomea.item.TomeaItems;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
@@ -28,6 +29,7 @@ public class ModItemGroups {
                         entries.accept(TomeaHeadBlock.TOMEA_HEAD_BLOCK);
                         entries.accept(TomeaItems.TOMEA_COIN);
                         entries.accept(TomeaItems.OIL_BUCKET);
+                        entries.accept(ModBlocks.COIN_CRATE);
 
                         // Culinary
                         entries.accept(TomeaItems.TOMEA_APPLE);

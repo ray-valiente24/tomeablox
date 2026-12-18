@@ -9,6 +9,7 @@ import com.tomea.fluid.ModFluids;
 import com.tomea.item.TomeaCombatItems;
 import com.tomea.item.TomeaItems;
 import com.tomea.sound.ModSounds;
+import com.tomea.villager.ModVillagers;
 import net.fabricmc.api.ModInitializer;
 
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
@@ -65,6 +66,7 @@ public class TomeaBlox implements ModInitializer {
 		ModEntityTypes.initialize();
 		ModSounds.initialize();
 		ModBlockEntities.initialize();
+		ModVillagers.initialize();
 
 		LOGGER.info("Hello TomeaBlox");
 
