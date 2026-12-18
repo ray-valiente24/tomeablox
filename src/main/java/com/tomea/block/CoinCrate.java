@@ -45,6 +45,13 @@ public class CoinCrate extends Block implements EntityBlock {
     }
 
     @Override
+    public BlockState playerWillDestroy(Level level, BlockPos pos, BlockState state, Player player) {
+        if (!level.isClientSide() && level.getBlockEntity(pos) instanceof CoinCrateBlockEntity blockEntity) {
+            Containers.dropContents(level, pos, blockEntity);
+        }
+        return super.playerWillDestroy(level, pos, state, player);
+    }
+    @Override
     protected void affectNeighborsAfterRemoval(BlockState state, ServerLevel level, BlockPos pos, boolean movedByPiston) {
         Containers.updateNeighboursAfterDestroy(state, level, pos);
         super.affectNeighborsAfterRemoval(state, level, pos, movedByPiston);

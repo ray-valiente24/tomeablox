@@ -26,7 +26,7 @@ import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntPr
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-// TODO: Finish entity via GeckoLib
+// TODO: Add commands
 
 public class TomeaBlox implements ModInitializer {
 	public static final String MOD_ID = "tomeablox";

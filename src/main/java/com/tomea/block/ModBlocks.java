@@ -30,7 +30,7 @@ public class ModBlocks {
             )
     );
 
-
+    // for Workstation
     public static final Block COIN_CRATE = registerBlock(
             "coin_crate",
             CoinCrate::new,
