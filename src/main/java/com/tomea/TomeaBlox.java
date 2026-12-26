@@ -3,6 +3,7 @@ package com.tomea;
 import com.tomea.block.ModBlocks;
 import com.tomea.block.TomeaHeadBlock;
 import com.tomea.block.entity.ModBlockEntities;
+import com.tomea.command.TomeabloxCommands;
 import com.tomea.effects.TomeaEffects;
 import com.tomea.entity.ModEntityTypes;
 import com.tomea.fluid.ModFluids;
@@ -12,6 +13,7 @@ import com.tomea.sound.ModSounds;
 import com.tomea.villager.ModVillagers;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.minecraft.ChatFormatting;
@@ -67,6 +69,9 @@ public class TomeaBlox implements ModInitializer {
 		ModSounds.initialize();
 		ModBlockEntities.initialize();
 		ModVillagers.initialize();
+
+		// Register custom commands
+		CommandRegistrationCallback.EVENT.register(TomeabloxCommands::register);
 
 		LOGGER.info("Hello TomeaBlox");
 
