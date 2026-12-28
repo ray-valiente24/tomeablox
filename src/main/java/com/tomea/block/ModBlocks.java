@@ -8,11 +8,14 @@ import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.random.WeightedList;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.sounds.AmbientLeavesBlockSoundPlayer;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.levelgen.feature.Feature;
 
 import java.util.function.Function;
 
@@ -71,7 +74,23 @@ public class ModBlocks {
             ),
             BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)
     );
-
+    // Sapling
+    public static final ResourceKey<Feature> TOMEA_TREE_KEY = ResourceKey.create(
+            Registries.FEATURE,
+            TomeaBlox.id("tomea_tree")
+    );
+    public static final TreeGrower TOMEA_TREE_GROWER = new TreeGrower(
+            "tomea",
+            WeightedList.of(TOMEA_TREE_KEY),
+            WeightedList.of(),
+            WeightedList.of(),
+            null
+    );
+    public static final Block TOMEA_SAPLING = registerBlock(
+            "tomea_sapling",
+            properties -> new SaplingBlock(TOMEA_TREE_GROWER, properties),
+            BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)
+    );
 
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> factory, BlockBehaviour.Properties properties) {

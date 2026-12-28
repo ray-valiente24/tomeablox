@@ -36,6 +36,7 @@ public class ModItemGroups {
                         entries.accept(ModBlocks.STRIPPED_TOMEA_WOOD);
                         entries.accept(ModBlocks.TOMEA_PLANKS);
                         entries.accept(ModBlocks.TOMEA_LEAVES);
+                        entries.accept(ModBlocks.TOMEA_SAPLING); // the sapling
 
                         // Culinary
                         entries.accept(TomeaItems.TOMEA_APPLE);
