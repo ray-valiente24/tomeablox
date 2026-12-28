@@ -4,16 +4,14 @@ import com.tomea.TomeaBlox;
 
 import com.tomea.fluid.ModFluids;
 import net.minecraft.core.Registry;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.LiquidBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.AmbientLeavesBlockSoundPlayer;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.function.Function;
@@ -36,6 +34,44 @@ public class ModBlocks {
             CoinCrate::new,
             BlockBehaviour.Properties.ofFullCopy(Blocks.BARREL)
     );
+
+    // for Wood type
+    public static final Block TOMEA_LOG = registerBlock(
+            "tomea_log",
+            RotatedPillarBlock::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)
+    );
+    public static final Block STRIPPED_TOMEA_LOG = registerBlock(
+            "stripped_tomea_log",
+            RotatedPillarBlock::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_LOG)
+    );
+    public static final Block TOMEA_WOOD = registerBlock(
+            "tomea_wood",
+            RotatedPillarBlock::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)
+    );
+    public static final Block STRIPPED_TOMEA_WOOD = registerBlock(
+            "stripped_tomea_wood",
+            RotatedPillarBlock::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_WOOD)
+    );
+    public static final Block TOMEA_PLANKS = registerBlock(
+            "tomea_planks",
+            Block::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS)
+    );
+    public static final Block TOMEA_LEAVES = registerBlock(
+            "tomea_leaves",
+            properties -> new UntintedParticleLeavesBlock(
+                    0.01f,
+                    ParticleTypes.PALE_OAK_LEAVES,
+                    AmbientLeavesBlockSoundPlayer.noAmbientSound(),
+                    properties
+            ),
+            BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)
+    );
+
 
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> factory, BlockBehaviour.Properties properties) {

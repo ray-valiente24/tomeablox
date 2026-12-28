@@ -30,6 +30,12 @@ public class ModItemGroups {
                         entries.accept(TomeaItems.TOMEA_COIN);
                         entries.accept(TomeaItems.OIL_BUCKET);
                         entries.accept(ModBlocks.COIN_CRATE);
+                        entries.accept(ModBlocks.TOMEA_LOG);
+                        entries.accept(ModBlocks.STRIPPED_TOMEA_LOG);
+                        entries.accept(ModBlocks.TOMEA_WOOD);
+                        entries.accept(ModBlocks.STRIPPED_TOMEA_WOOD);
+                        entries.accept(ModBlocks.TOMEA_PLANKS);
+                        entries.accept(ModBlocks.TOMEA_LEAVES);
 
                         // Culinary
                         entries.accept(TomeaItems.TOMEA_APPLE);
