@@ -34,5 +34,6 @@
   "block.tomeablox.stripped_tomea_wood": "Stripped Tomea Wood",
   "block.tomeablox.tomea_planks": "Tomea Planks",
   "block.tomeablox.tomea_leaves": "Tomea Leaves",
-  "block.tomeablox.tomea_sapling": "Tomea Sapling"
+  "block.tomeablox.tomea_sapling": "Tomea Sapling",
+  "biome.tomeablox.tomea_forest": "Tomea Forest"
 }

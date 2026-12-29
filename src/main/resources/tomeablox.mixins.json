@@ -3,7 +3,8 @@
 	"package": "com.tomea.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
-		"ExampleMixin"
+		"ExampleMixin",
+		"OverworldBiomeMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

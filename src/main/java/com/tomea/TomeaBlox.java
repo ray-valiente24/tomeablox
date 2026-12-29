@@ -11,23 +11,24 @@ import com.tomea.item.TomeaCombatItems;
 import com.tomea.item.TomeaItems;
 import com.tomea.sound.ModSounds;
 import com.tomea.villager.ModVillagers;
-import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
-
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.storage.loot.BuiltInLootTables;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+// TODO: Add the custom dimension. Don't forget to bump it to 0.7.0
 
 public class TomeaBlox implements ModInitializer {
 	public static final String MOD_ID = "tomeablox";
