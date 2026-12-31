@@ -28,7 +28,7 @@ import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntPr
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-// TODO: Add the custom dimension. Don't forget to bump it to 0.7.0
+// TODO: Finish the custom dimension.
 
 public class TomeaBlox implements ModInitializer {
 	public static final String MOD_ID = "tomeablox";
