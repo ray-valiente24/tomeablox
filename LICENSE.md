@@ -1,6 +1,6 @@
 # Tomea Modding License (TML) v1.2.1
 
-Copyright (c) 2026 Pizeltray Studios. All Rights Reserved.
+Copyright (c) 2027 Pizeltray Studios. All Rights Reserved.
 
 This license governs the use, compilation, and sharing of the source code, assets, and compiled files ("the Software") belonging to **Pizeltray Studios** ("the Owner"). By downloading, viewing, compiling, or using the Software, you agree to the following terms:
 
